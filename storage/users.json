@@ -1,0 +1,38 @@
+{
+  "torvalds": {
+    "repositories": [
+      {
+        "name": "1590A",
+        "html_url": "https://github.com/torvalds/1590A",
+        "description": "Random odd guitar pedal design in kicad",
+        "language": "OpenSCAD"
+      },
+      {
+        "name": "GuitarPedal",
+        "html_url": "https://github.com/torvalds/GuitarPedal",
+        "description": "Linus learns analog circuits",
+        "language": "OpenSCAD"
+      },
+      {
+        "name": "libdc-for-dirk",
+        "html_url": "https://github.com/torvalds/libdc-for-dirk",
+        "description": "Only use for syncing with Dirk, don't use for anything else",
+        "language": "C"
+      },
+      {
+        "name": "libgit2",
+        "html_url": "https://github.com/torvalds/libgit2",
+        "description": "A cross-platform, linkable library implementation of Git that you can use in your application.",
+        "language": "C"
+      },
+      {
+        "name": "linux",
+        "html_url": "https://github.com/torvalds/linux",
+        "description": "Linux kernel source tree",
+        "language": "C"
+      }
+    ],
+    "last_updated": "2025-10-26T00:21:37.557574",
+    "total_repos": 5
+  }
+}

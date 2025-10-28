@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub User Repository Tracker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>GitHub User Repository Tracker</h1>
+            <p>Enter a GitHub username to fetch their repository information</p>
+        </header>
+        
+        <main>
+            <div class="search-section">
+                <form id="searchForm">
+                    <div class="input-group">
+                        <input 
+                            type="text" 
+                            id="usernameInput" 
+                            placeholder="Enter GitHub username..."
+                            required
+                        >
+                        <button type="submit" id="searchButton">
+                            <span id="buttonText">Search</span>
+                            <span id="loadingSpinner" class="spinner hidden">⏳</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+            
+            <div id="resultsSection" class="results-section hidden">
+                <div class="status-info">
+                    <span id="statusMessage"></span>
+                </div>
+                
+                <div id="repositoriesList" class="repositories-list">
+                    <!-- Repository cards will be inserted here -->
+                </div>
+            </div>
+            
+            <div id="errorSection" class="error-section hidden">
+                <div class="error-message">
+                    <span id="errorText"></span>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Built with Python Flask • GitHub API Integration</p>
+        </footer>
+    </div>
+    
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

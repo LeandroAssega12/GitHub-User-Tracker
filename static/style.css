@@ -1,0 +1,220 @@
+/* GitHub User Repository Tracker - Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #4b022b 0%, #640364 50%, #AF008F 100%);
+    min-height: 100vh;
+    color: #333;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    color: white;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.search-section {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    margin-bottom: 30px;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+#usernameInput {
+    flex: 1;
+    padding: 15px 20px;
+    border: 2px solid #e1e5e9;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+#usernameInput:focus {
+    outline: none;
+    border-color: #4b022b;
+}
+
+#searchButton {
+    padding: 15px 30px;
+    background: linear-gradient(135deg, #4b022b 0%, #8B008B 50%, #AF008F 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    min-width: 120px;
+}
+
+#searchButton:hover {
+    transform: translateY(-2px);
+}
+
+#searchButton:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.spinner {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.results-section {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    margin-bottom: 30px;
+}
+
+.status-info {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    border-left: 4px solid #4b022b;
+}
+
+.status-info.updated {
+    border-left-color: #8B008B;
+}
+
+.repositories-list {
+    display: grid;
+    gap: 20px;
+}
+
+.repository-card {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #e9ecef;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.repository-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.repo-name {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #4b022b;
+    margin-bottom: 10px;
+    text-decoration: none;
+}
+
+.repo-name:hover {
+    text-decoration: underline;
+}
+
+.repo-description {
+    color: #6c757d;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.repo-details {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.repo-detail {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #495057;
+    font-size: 0.9rem;
+}
+
+.repo-detail .icon {
+    font-size: 1rem;
+}
+
+.error-section {
+    background: #f8d7da;
+    color: #4b022b;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #f5c6cb;
+    margin-bottom: 30px;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    opacity: 0.8;
+    margin-top: auto;
+    padding: 20px 0;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    .container {
+        padding: 10px;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    .input-group {
+        flex-direction: column;
+    }
+    
+    .search-section, .results-section {
+        padding: 20px;
+    }
+    
+    .repo-details {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
